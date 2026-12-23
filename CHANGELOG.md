@@ -11,6 +11,8 @@ Ghi theo [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), đánh số p
 
 ### Changed
 
+- Kế hoạch: thêm phỏng vấn người dùng thực tế (Ngày 2, 2–5, 6, 13); issue ghi nhánh trong sơ đồ top-down của dự án.
+
 ### Removed
 
 ### Fixed
