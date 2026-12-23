@@ -213,12 +213,12 @@ Cập nhật ngay trong PR của mỗi ngày.
   - README hoàn chỉnh: ảnh, kiến trúc, pattern, cách chạy, tài khoản, link deploy.
   - Chụp ảnh màn hình (cả điện thoại nhận thông báo); tag `v1.0.0-rc.1`.
   - Demo (ngoài repo, hỏi user trước khi làm): kịch bản, slide, video dự phòng có cảnh điện thoại.
-- Xong khi: e2e xanh; mọi mục trong sơ đồ top-down có tài liệu hoặc code tương ứng; slide và video sẵn sàng.
+- Xong khi: e2e xanh; mọi mục trong sơ đồ top-down có tài liệu hoặc code tương ứng; nếu đã làm demo thì slide và video sẵn sàng.
 - Đọc: `presentation/demo_script.md` (kịch bản AIDA), `docs/demo-video-script.md`, `docs/video-demo.md`.
 
 ### Ngày 14: Tổng duyệt và phát hành
 - Mã mục: 5.1, 6.4, 7.3, 8.2
-- Làm: tổng duyệt 2 lần có bấm giờ; sửa lỗi nhỏ phát hiện khi tổng duyệt; chốt `hoi-dap.md`; tập nói 5 câu; chạy checklist trước demo; CHANGELOG, tag v1.0.0, GitHub Release (đính kèm APK); cập nhật bảng tiến độ; HANDOFF cuối.
+- Làm: tổng duyệt 2 lần có bấm giờ; sửa lỗi nhỏ phát hiện khi tổng duyệt; chuẩn bị phần hỏi đáp (ngoài repo); tập nói 5 câu; chạy checklist trước demo; CHANGELOG, tag v1.0.0, GitHub Release (đính kèm APK); cập nhật bảng tiến độ; HANDOFF cuối.
 - Xong khi: v1.0.0 đã phát hành; bản deploy chạy đúng kịch bản.
 
 ## Khi trễ
