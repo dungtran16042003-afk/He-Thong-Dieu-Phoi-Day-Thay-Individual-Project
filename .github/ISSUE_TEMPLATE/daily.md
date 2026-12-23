@@ -8,7 +8,7 @@ labels: ["plan: daily"]
 - **Mục tiêu:**
 - **Nhánh:** `<type>/<mô-tả>` · **Pattern:** · **Advisor:**
 - **FR:**
-- **Nhánh trong sơ đồ top-down:**
+- **Mã mục (sơ đồ top-down):**
 
 ### Chi tiết
 
