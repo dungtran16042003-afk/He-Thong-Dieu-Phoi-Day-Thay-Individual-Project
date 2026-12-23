@@ -1,0 +1,7 @@
+# <type>(<scope>): <mô tả ngắn, không chấm cuối>
+#   type: feat | fix | docs | test | refactor | chore
+#   scope: tên module (leave, cover, ...) hoặc frontend, devops, docs
+#
+# Thân (tùy chọn): vì sao thay đổi.
+#
+# Refs #<issue>   hoặc   Closes #<issue>

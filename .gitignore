@@ -1,0 +1,46 @@
+# Bí mật: chỉ commit .env.example
+.env
+.env.*
+!.env.example
+
+# Khóa, file ký, gói Android (khóa ký APK giữ ngoài repo)
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+signing-key-info.txt
+*.apk
+*.aab
+
+# Dữ liệu cục bộ, bản sao lưu
+/data/
+*.dump
+*.gpg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Ghi chú làm việc, editor, hệ điều hành
+HANDOFF.md
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
