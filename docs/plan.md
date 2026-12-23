@@ -48,7 +48,7 @@ Cập nhật ngay trong PR của mỗi ngày.
 
 ### Ngày 1: Set up hệ thống (không code)
 - Làm:
-  - Ghép sơ đồ Cấu trúc chuẩn của mentor và áp dụng cho dự án (ngoài repo, ở thư mục dự án).
+  - Sơ đồ top-down của dự án, theo cách chia trong sơ đồ mẫu của mentor (repo `top-down-dieu-phoi-day-thay`).
   - Kế hoạch 14 ngày: file này.
   - File cấu hình repo: `.gitignore`, `.gitattributes`, `.gitmessage`, pre-commit, mẫu PR và issue, `CONTRIBUTING.md`, `CHANGELOG.md`, `README.md`, `CLAUDE.md`.
   - GitHub: label, 2 milestone, issue #1–#14, bảo vệ `main`, chỉ cho merge commit.
@@ -64,8 +64,9 @@ Cập nhật ngay trong PR của mỗi ngày.
   - `docs/architecture/overview.md`: C4 Context + Container (có PWA, APK Android và dịch vụ push của trình duyệt), kiểu kiến trúc, 9 module.
   - `docs/database/schema.md`: ERD 3NF, ví dụ chuẩn hóa từng bước, phác phi chuẩn hóa và star schema.
   - `docs/decisions.md`: ADR-001 modular monolith, 002 stack, 003 lõi không AI + trợ lý tùy chọn, 004 Render + Neon, 005 xếp hạng tất định theo cấp, 006 khóa lạc quan, 007 audit append-only, 008 trùng lịch theo giờ thực, 009 web app chuẩn (PWA) + APK Android thay cho app native.
+  - `docs/interviews.md` phần 1, phỏng vấn người dùng thực tế: ai cần hỏi (giáo viên Tiểu học, THCS, THPT; tổ trưởng; BGH; ít nhất 6 người, mỗi cấp ít nhất 2), kịch bản 20–30 phút, mẫu ghi chép, cách ẩn danh (mã như TH-GV-01); phiếu khảo sát online (tùy chọn). Ghi chép gốc để ngoài repo.
   - Cập nhật README.
-- Xong khi: mọi user story có tiêu chí chấp nhận; mọi FR có ngày; Mermaid hiện đúng trên GitHub.
+- Xong khi: mọi user story có tiêu chí chấp nhận; mọi FR có ngày; Mermaid hiện đúng trên GitHub; có kịch bản phỏng vấn và danh sách người cần hỏi.
 - Đọc: `docs/brief.md`, `docs/prd.md` §2–5, `docs/ontology.md` §1–3.
 
 ### Ngày 3: Khung code, CI, deploy thử
@@ -106,6 +107,7 @@ Cập nhật ngay trong PR của mỗi ngày.
   - Xem trước tiết bị ảnh hưởng: TKB còn hiệu lực × các ngày nghỉ, trừ ngày lễ và Chủ nhật, tính theo giờ thực của từng cấp.
   - Giao diện: form tạo đơn, "Đơn của tôi".
   - `states.md` (đơn nghỉ), `sequences.md` (xin nghỉ); `04-state.md` + bài tập.
+  - `docs/interviews.md` phần 2: tổng hợp phỏng vấn (ẩn danh): cách làm hiện nay, khó khăn, quy tắc từng cấp; bảng giả định → đúng/sai; sửa `requirements.md` và quy tắc theo cấp trước khi làm Ngày 7–8.
 - Xong khi: test đủ bảng chuyển trạng thái; chuyển sai trạng thái trả 409 kèm `invalid_transition`.
 - Đọc: `src/core/fsm.py`, `docs/ontology.md` §2, `src/services/periods.py`.
 
@@ -181,6 +183,7 @@ Cập nhật ngay trong PR của mỗi ngày.
 - Làm:
   - Test e2e Playwright cho luồng demo, chạy trong CI; màn của người dạy thay chạy thêm ở khung điện thoại (vd Pixel 7).
   - Xuất `docs/api/openapi.json`, kèm test "spec khớp code".
+  - Cho 2–3 người dùng thật thử app trên điện thoại (3–5 việc, khoảng 15 phút mỗi người); ghi lỗi và góp ý vào `docs/interviews.md` phần 3.
   - Rà docs khớp code: C4 đủ 4 mức, sequence, state, ER, components, `solid.md`, 10 pattern đủ 3 output.
   - README hoàn chỉnh: ảnh, kiến trúc, pattern, cách chạy, tài khoản, link deploy.
   - Chụp ảnh màn hình (cả điện thoại nhận thông báo); dựng `demo/slides.pptx`; chốt `loi-thoai.md` và `kich-ban-demo.md`; quay video dự phòng (có cảnh điện thoại); tag `v1.0.0-rc.1`.
@@ -188,7 +191,7 @@ Cập nhật ngay trong PR của mỗi ngày.
 - Đọc: `demo/slide-outline.md`, `demo/kich-ban-demo.md`, `docs/plan.md`.
 
 ### Ngày 14: Tổng duyệt và phát hành
-- Làm: tổng duyệt 2 lần có bấm giờ; sửa lỗi nhỏ phát hiện khi tổng duyệt; chốt `hoi-dap.md`; tập nói 5 câu; chạy checklist trước demo; CHANGELOG, tag v1.0.0, GitHub Release (đính kèm APK); cập nhật bảng tiến độ; HANDOFF cuối.
+- Làm: tổng duyệt 2 lần có bấm giờ; sửa lỗi nhỏ phát hiện khi tổng duyệt và khi người dùng thật thử; chốt `hoi-dap.md`; tập nói 5 câu; chạy checklist trước demo; CHANGELOG, tag v1.0.0, GitHub Release (đính kèm APK); cập nhật bảng tiến độ; HANDOFF cuối.
 - Xong khi: v1.0.0 đã phát hành; bản deploy chạy đúng kịch bản.
 
 ## Khi trễ
@@ -198,7 +201,7 @@ Cập nhật ngay trong PR của mỗi ngày.
 2. Biểu đồ báo cáo (giữ bảng và CSV).
 3. Sao lưu tự động (giữ tài liệu).
 
-**Không cắt:** luồng chính Ngày 4–9, tài liệu theo Cấu trúc chuẩn, 10 file pattern, app (PWA, thông báo đẩy, số trên biểu tượng, APK Android) vì user yêu cầu.
+**Không cắt:** phỏng vấn người dùng thực tế, luồng chính Ngày 4–9, tài liệu theo Cấu trúc chuẩn, 10 file pattern, app (PWA, thông báo đẩy, số trên biểu tượng, APK Android) vì user yêu cầu.
 
 **Làm nếu dư:** nhập TKB CSV/XLSX (FR-14): Adapter đọc file → chuẩn hóa → kiểm tra → lưu phiên bản TKB mới (Template Method); còn lỗi thì không ghi gì. Đọc `scripts/import_timetable_xls.py`, `src/services/timetable_import.py`.
 
