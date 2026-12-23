@@ -1,11 +1,28 @@
-# Hệ thống điều phối dạy thay
+# Hệ Thống Điều Phối Dạy Thay – Individual Project
 
-Web app cho trường phổ thông cấp 1–3: khi có thầy cô xin nghỉ, hệ thống tìm người dạy thay nhanh và rõ ràng. Luồng chính: xin nghỉ → duyệt → gợi ý người trống, kèm lý do → phân công → người dạy thay nhận thông báo và xác nhận.
+Dùng trên web và app, dành cho thầy cô trường cấp 1–3. Mục đích là giúp nhà trường tìm người dạy thay nhanh và rõ ràng khi có thầy cô xin nghỉ, thay vì xin nghỉ qua tin nhắn Zalo rồi tổ trưởng phải kiểm tra lại lịch của mọi người để điều phối người dạy thay.
 
-- Máy tính: mở bằng trình duyệt.
-- iPhone: Safari → "Thêm vào màn hình chính".
-- Android: cài file APK, hoặc Chrome → "Thêm vào màn hình chính".
+**Luồng chính:** xin nghỉ → duyệt → gợi ý người trống, kèm lý do → phân công → người dạy thay nhận thông báo và xác nhận.
 
-**Công nghệ:** FastAPI, PostgreSQL, React (TypeScript). Deploy trên Render và Neon.
+**Trạng thái:** đang phát triển theo kế hoạch 14 ngày (23/12/2026 → 05/01/2027). Tiến độ từng ngày ở [docs/plan.md](docs/plan.md).
 
-**Trạng thái:** đang làm theo kế hoạch 14 ngày (23/12/2026 → 05/01/2027), xem [`docs/plan.md`](docs/plan.md). README đầy đủ (kiến trúc, cách chạy, tài khoản demo, link deploy) xong ở Ngày 13.
+## Cấu trúc dự án
+
+Dự án được chia từ trên xuống (top-down) thành 9 nhánh, bắt đầu từ phỏng vấn người dùng thực tế. Sơ đồ gốc và script vẽ ở repo `top-down-dieu-phoi-day-thay`.
+
+![Sơ đồ top-down của dự án](docs/images/so-do-top-down.png)
+
+## Công nghệ
+
+| Phần | Công nghệ |
+|---|---|
+| Backend | Python 3.12, FastAPI, SQLAlchemy 2, Alembic, PostgreSQL 16 |
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS 4, TanStack Query |
+| App | Web app chuẩn (PWA) có thông báo đẩy, cài được lên iPhone và Android; file APK cho Android |
+| Hạ tầng | Docker, GitHub Actions, Render, Neon |
+
+## Tài liệu
+
+- [Kế hoạch và tiến độ](docs/plan.md)
+- [Cách đóng góp: nhánh, commit, PR](CONTRIBUTING.md)
+- [Nhật ký thay đổi](CHANGELOG.md)
